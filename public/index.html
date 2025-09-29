@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bacolod PUV Routes Map - TransitGo</title>
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+      crossorigin=""
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header id="topbar">
+      <div class="brand">
+        <span class="logo" aria-hidden="true">T</span>
+        <span class="title">TransitGo — Bacolod City Routes</span>
+      </div>
+      <form id="search-form" role="search" onsubmit="return false;">
+        <input id="search-input" type="search" placeholder="Search routes (e.g., Bata-Mandalagan)" aria-label="Search routes" />
+        <button type="button" id="clear-search" aria-label="Clear search">✕</button>
+      </form>
+    </header>
+
+    <div id="app">
+      <aside id="sidebar">
+        <h1>Bacolod City Jeepney Routes</h1>
+        <div id="route-list"></div>
+        <div class="actions">
+          <button id="show-all">Show all</button>
+          <button id="hide-all">Hide all</button>
+          <button id="locate-me">Locate me</button>
+        </div>
+        <div class="info-panel">
+          <h3>Route Information</h3>
+          <p class="note">
+            ✅ Verified routes with accurate GPS coordinates<br>
+            🚌 Real jeepney fares and schedules<br>
+            📍 60+ accurate stops in Bacolod City
+          </p>
+        </div>
+      </aside>
+      <main id="map"></main>
+    </div>
+
+    <script
+      src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+      integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+      crossorigin=""
+    ></script>
+    <script src="./routes.js"></script>
+    <script src="./apps.js"></script>
+  </body>
+</html>

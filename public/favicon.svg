@@ -1,0 +1,24 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- TransitGo Logo - Jeepney Icon -->
+  <rect width="32" height="32" rx="6" fill="#1f2937"/>
+  
+  <!-- Jeepney Body -->
+  <rect x="4" y="12" width="24" height="10" rx="2" fill="#3b82f6"/>
+  
+  <!-- Jeepney Windows -->
+  <rect x="6" y="14" width="4" height="3" rx="1" fill="#e5e7eb"/>
+  <rect x="12" y="14" width="4" height="3" rx="1" fill="#e5e7eb"/>
+  <rect x="18" y="14" width="4" height="3" rx="1" fill="#e5e7eb"/>
+  <rect x="24" y="14" width="2" height="3" rx="1" fill="#e5e7eb"/>
+  
+  <!-- Jeepney Wheels -->
+  <circle cx="8" cy="24" r="3" fill="#374151"/>
+  <circle cx="24" cy="24" r="3" fill="#374151"/>
+  <circle cx="8" cy="24" r="1.5" fill="#6b7280"/>
+  <circle cx="24" cy="24" r="1.5" fill="#6b7280"/>
+  
+  <!-- Route Line -->
+  <path d="M2 8 L30 8" stroke="#10b981" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="6" cy="8" r="2" fill="#10b981"/>
+  <circle cx="26" cy="8" r="2" fill="#10b981"/>
+</svg>
